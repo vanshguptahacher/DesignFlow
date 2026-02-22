@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DesignFlow — A powerful, free, browser-based design tool. Create stunning visuals with shapes, text, and custom polygons. No downloads, no sign-ups.">
+  <title>DesignFlow — Visual Design Made Beautiful</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+
+  <!-- ═══════════════════ NAVIGATION ═══════════════════ -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-brand">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5z" fill="url(#ng1)"/><path d="M2 17l10 5 10-5" stroke="url(#ng2)" stroke-width="2" fill="none"/><path d="M2 12l10 5 10-5" stroke="url(#ng3)" stroke-width="2" fill="none"/><defs><linearGradient id="ng1" x1="2" y1="2" x2="22" y2="12"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#6366f1"/></linearGradient><linearGradient id="ng2" x1="2" y1="17" x2="22" y2="22"><stop stop-color="#818cf8"/><stop offset="1" stop-color="#4f46e5"/></linearGradient><linearGradient id="ng3" x1="2" y1="12" x2="22" y2="17"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#6366f1"/></linearGradient></defs></svg>
+        <span>DesignFlow</span>
+      </a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how-to-use">How to Use</a>
+        <a href="#why">Why DesignFlow</a>
+      </div>
+      <a href="editor.html" class="nav-cta">Open Editor →</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════ HERO ═══════════════════ -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+      <div class="hero-glow hero-glow-3"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Free &amp; Open · No Sign-Up Required
+      </div>
+      <h1 class="hero-title">
+        Design <span class="gradient-text">Beautiful</span><br>
+        Visuals in Your Browser
+      </h1>
+      <p class="hero-subtitle">
+        A powerful DOM-based design editor with shapes, text, custom polygons,
+        smart alignment, zoom controls, undo/redo, and instant export.
+        All running locally — no servers, no accounts.
+      </p>
+      <div class="hero-actions">
+        <a href="editor.html" class="btn btn-primary btn-lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><polygon points="5,3 19,12 5,21" fill="currentColor"/></svg>
+          Launch Editor
+        </a>
+        <a href="#features" class="btn btn-ghost btn-lg">
+          Explore Features ↓
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-number">8</span><span class="stat-label">Shape Types</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-number">25+</span><span class="stat-label">Editing Tools</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-number">0</span><span class="stat-label">Dependencies</span></div>
+      </div>
+    </div>
+
+    <!-- Editor preview mockup -->
+    <div class="hero-preview">
+      <div class="preview-window">
+        <div class="preview-titlebar">
+          <div class="preview-dots"><span></span><span></span><span></span></div>
+          <span class="preview-title">DesignFlow Editor</span>
+        </div>
+        <div class="preview-body">
+          <div class="preview-sidebar-left">
+            <div class="preview-layer"></div>
+            <div class="preview-layer active"></div>
+            <div class="preview-layer"></div>
+          </div>
+          <div class="preview-canvas">
+            <div class="preview-shape shape-rect"></div>
+            <div class="preview-shape shape-circle"></div>
+            <div class="preview-shape shape-triangle"></div>
+            <div class="preview-shape shape-star"></div>
+            <div class="preview-shape shape-text">Aa</div>
+          </div>
+          <div class="preview-sidebar-right">
+            <div class="preview-prop"></div>
+            <div class="preview-prop wide"></div>
+            <div class="preview-prop"></div>
+            <div class="preview-slider"></div>
+            <div class="preview-color"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FEATURES ═══════════════════ -->
+  <section id="features">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-tag">Features</span>
+        <h2>Everything You Need to Design</h2>
+        <p>Powerful tools packed into a lightweight, browser-based editor</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card featured">
+          <div class="feature-icon icon-shapes">
+            <svg width="28" height="28" viewBox="0 0 28 28"><rect x="3" y="4" width="22" height="20" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="20" cy="8" r="4" fill="currentColor" opacity="0.3"/></svg>
+          </div>
+          <h3>7 Shape Types</h3>
+          <p>Rectangles, circles, triangles, stars, lines, text boxes, and custom polygons with adjustable sides. Every shape is a DOM element — no canvas needed.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon icon-polygon">
+            <svg width="28" height="28" viewBox="0 0 28 28"><polygon points="14,2 26,10 22,24 6,24 2,10" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>Custom Polygons</h3>
+          <p>Create polygons with 3 to 20 sides. Adjust sides dynamically from the properties panel — hexagons, octagons, and beyond.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon icon-transform">
+            <svg width="28" height="28" viewBox="0 0 28 28"><rect x="6" y="6" width="16" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 2"/><circle cx="6" cy="6" r="2.5" fill="currentColor"/><circle cx="22" cy="6" r="2.5" fill="currentColor"/><circle cx="6" cy="22" r="2.5" fill="currentColor"/><circle cx="22" cy="22" r="2.5" fill="currentColor"/></svg>
+          </div>
+          <h3>Drag, Resize &amp; Rotate</h3>
+          <p>Intuitive grab-to-drag, corner resize handles with minimum size constraints, and smooth rotation with a circular handle.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon icon-color">
+            <svg width="28" height="28" viewBox="0 0 28 28"><circle cx="11" cy="11" r="7" fill="#6366f1" opacity="0.8"/><circle cx="17" cy="11" r="7" fill="#a78bfa" opacity="0.6"/><circle cx="14" cy="17" r="7" fill="#22d3ee" opacity="0.5"/></svg>
+          </div>
+          <h3>Custom Colors &amp; Opacity</h3>
+          <p>Full color picker with hex input, opacity slider from 0–100%, and adjustable border radius for any shape element.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon icon-undo">
+            <svg width="28" height="28" viewBox="0 0 28 28"><path d="M6 14h16a5 5 0 010 10H16" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" transform="scale(-1,1) translate(-28,0)"/><polyline points="10,10 5,14 10,18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Undo &amp; Redo</h3>
+          <p>Full history stack with up to 50 snapshots. Ctrl+Z to undo, Ctrl+Shift+Z to redo — just like professional design tools.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon icon-align">
+            <svg width="28" height="28" viewBox="0 0 28 28"><line x1="14" y1="4" x2="14" y2="24" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/><rect x="6" y="7" width="16" height="5" rx="1.5" fill="currentColor" opacity="0.5"/><rect x="8" y="16" width="12" height="5" rx="1.5" fill="currentColor" opacity="0.5"/></svg>
+          </div>
+          <h3>Smart Alignment</h3>
+          <p>6 alignment tools — align left, center, right, top, middle, bottom. Position elements precisely on the canvas in one click.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon icon-zoom">
+            <svg width="28" height="28" viewBox="0 0 28 28"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><line x1="18" y1="18" x2="25" y2="25" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><line x1="8" y1="12" x2="16" y2="12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="12" y1="8" x2="12" y2="16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Zoom &amp; Grid</h3>
+          <p>Zoom in/out from 25% to 300%. Toggle dot-grid overlay for precise positioning. Full control over your workspace view.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon icon-layers">
+            <svg width="28" height="28" viewBox="0 0 28 28"><rect x="4" y="14" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="8" y="8" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><rect x="10" y="4" width="14" height="10" rx="2" fill="currentColor" opacity="0.2" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <h3>Layers Panel</h3>
+          <p>Visual layer list sorted by z-index. Click to select, arrow buttons to reorder. Icons show element types at a glance.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon icon-lock">
+            <svg width="28" height="28" viewBox="0 0 28 28"><rect x="6" y="12" width="16" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 12V9a4 4 0 018 0v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Lock &amp; Protect</h3>
+          <p>Lock any element to prevent accidental edits. Locked elements can't be moved, resized, rotated, or deleted.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon icon-keyboard">
+            <svg width="28" height="28" viewBox="0 0 28 28"><rect x="3" y="7" width="22" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><line x1="7" y1="11" x2="9" y2="11" stroke="currentColor" stroke-width="1.5"/><line x1="11" y1="11" x2="13" y2="11" stroke="currentColor" stroke-width="1.5"/><line x1="15" y1="11" x2="17" y2="11" stroke="currentColor" stroke-width="1.5"/><line x1="19" y1="11" x2="21" y2="11" stroke="currentColor" stroke-width="1.5"/><line x1="8" y1="17" x2="20" y2="17" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Keyboard Shortcuts</h3>
+          <p>Arrow keys to nudge, Delete to remove, Ctrl+D to duplicate, Ctrl+Z to undo. Designed for speed and efficiency.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon icon-save">
+            <svg width="28" height="28" viewBox="0 0 28 28"><path d="M5 4h14l4 4v16a2 2 0 01-2 2H5a2 2 0 01-2-2V6a2 2 0 012-2z" fill="none" stroke="currentColor" stroke-width="2"/><rect x="8" y="16" width="12" height="6" rx="1" fill="currentColor" opacity="0.3"/><rect x="9" y="4" width="8" height="6" rx="1" fill="currentColor" opacity="0.2"/></svg>
+          </div>
+          <h3>Auto Persistence</h3>
+          <p>Every change auto-saves to localStorage. Refresh the page, close the tab — your design is always there when you return.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon icon-export">
+            <svg width="28" height="28" viewBox="0 0 28 28"><polyline points="8,4 2,14 8,24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="20,4 26,14 20,24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><line x1="16" y1="2" x2="12" y2="26" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <h3>JSON &amp; HTML Export</h3>
+          <p>Download your design as structured JSON data or as a standalone HTML file with inline styles — ready to share or embed.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ HOW TO USE ═══════════════════ -->
+  <section id="how-to-use">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-tag">How to Use</span>
+        <h2>Start Designing in 4 Steps</h2>
+        <p>From blank canvas to finished design — it's that simple</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>Add Shapes</h3>
+            <p>Click any shape button in the toolbar — rectangles, circles, triangles, stars, lines, text, or custom polygons. Each shape appears on the canvas instantly.</p>
+          </div>
+        </div>
+        <div class="step-card">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>Transform &amp; Style</h3>
+            <p>Click to select, then drag to move, use handles to resize &amp; rotate. Change colors, opacity, and border radius in the properties panel.</p>
+          </div>
+        </div>
+        <div class="step-card">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>Arrange Layers</h3>
+            <p>Use the layers panel to reorder elements. Align them precisely with 6 alignment tools. Lock important elements to prevent accidents.</p>
+          </div>
+        </div>
+        <div class="step-card">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h3>Export &amp; Share</h3>
+            <p>Download your design as JSON data or a standalone HTML file. Your work auto-saves locally, so you can always pick up where you left off.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ WHY DESIGNFLOW ═══════════════════ -->
+  <section id="why">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-tag">Why DesignFlow</span>
+        <h2>Built Different. By Design.</h2>
+        <p>What makes DesignFlow the right choice for quick visual design</p>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon">⚡</div>
+          <h3>Zero Setup</h3>
+          <p>No installation, no account, no downloads. Just open the HTML file and start designing. Runs 100% in your browser.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🔒</div>
+          <h3>Fully Private</h3>
+          <p>Everything stays on your machine. No data is sent to any server. Your designs are yours — always.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🪶</div>
+          <h3>Lightweight</h3>
+          <p>No frameworks, no dependencies. Pure HTML, CSS, and JavaScript — under 50KB total. Loads instantly.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🎨</div>
+          <h3>Full Customization</h3>
+          <p>Custom colors, opacity, border radius, font sizing, polygon sides — every property is adjustable in real-time.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">💾</div>
+          <h3>Persistent Storage</h3>
+          <p>Auto-saves to your browser's localStorage on every change. Refresh, close, reopen — your work is preserved.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">📤</div>
+          <h3>Instant Export</h3>
+          <p>Export clean JSON data for programmatic use, or a standalone HTML file with inline styles — ready to embed or share.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ CTA ═══════════════════ -->
+  <section id="cta">
+    <div class="section-inner">
+      <div class="cta-box">
+        <h2>Ready to Create?</h2>
+        <p>Launch DesignFlow and start building beautiful visuals — right now, for free.</p>
+        <a href="editor.html" class="btn btn-primary btn-xl">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><polygon points="5,3 19,12 5,21" fill="currentColor"/></svg>
+          Open DesignFlow Editor
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5z" fill="url(#fg1)"/><path d="M2 17l10 5 10-5" stroke="url(#fg2)" stroke-width="2" fill="none"/><path d="M2 12l10 5 10-5" stroke="url(#fg3)" stroke-width="2" fill="none"/><defs><linearGradient id="fg1" x1="2" y1="2" x2="22" y2="12"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#6366f1"/></linearGradient><linearGradient id="fg2" x1="2" y1="17" x2="22" y2="22"><stop stop-color="#818cf8"/><stop offset="1" stop-color="#4f46e5"/></linearGradient><linearGradient id="fg3" x1="2" y1="12" x2="22" y2="17"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#6366f1"/></linearGradient></defs></svg>
+        <span>DesignFlow</span>
+      </div>
+      <p class="footer-note">Built with ♥ using pure HTML, CSS &amp; vanilla JavaScript. No frameworks. No dependencies.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll animation script -->
+  <script>
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        e.preventDefault();
+        const target = document.querySelector(a.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
+
+    // Intersection Observer for scroll-in animations
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      },
+      { threshold: 0.1, rootMargin: '0px 0px -40px 0px' }
+    );
+
+    document.querySelectorAll('.feature-card, .step-card, .why-card, .cta-box').forEach(el => {
+      el.classList.add('animate-in');
+      observer.observe(el);
+    });
+
+    // Nav scroll effect
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 40);
+    });
+  </script>
+</body>
+</html>
